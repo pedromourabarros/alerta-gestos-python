@@ -1,5 +1,4 @@
-
-# 🖐️ Sistema de Detecção de Gesto para Situações de Emergência
+# Alerta de emergência por gestos em Python
 
 ## 📘 Descrição do Problema
 Durante quedas de energia, a comunicação se torna limitada. Em locais como hospitais, residências com idosos ou pessoas com deficiência, pode ser difícil pedir ajuda. Pensando nisso, o projeto propõe uma forma alternativa e acessível de sinalizar uma emergência com um simples gesto.
