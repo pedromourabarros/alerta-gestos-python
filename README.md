@@ -12,25 +12,28 @@ Este projeto utiliza **Python**, **OpenCV**, **MediaPipe** e **Pygame** para det
 
 ## ⚙️ Instruções de Execução
 
-### 1. Clonar o repositório
+### Preparar e executar
+
+O protótipo usa a webcam, a saída de áudio e a API `mp.solutions.hands` do MediaPipe. Use uma versão que inclua essa API.
+
 ```bash
-git clone https://github.com/pedromourabarros/gs-IOT.git
+git clone https://github.com/pedromourabarros/alerta-gestos-python.git
+cd alerta-gestos-python
+python -m venv .venv
 ```
 
-### 2. Criar ambiente virtual e ativar
-```bash
-python -m venv venv
-.venv\Scriptsactivate
+No Windows com PowerShell, execute na pasta do projeto
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install mediapipe==0.10.21 opencv-contrib-python pygame
+.\.venv\Scripts\python.exe main.py
 ```
 
-### 3. Instalar dependências
-```bash
-pip install mediapipe opencv-python pygame
-```
+No Linux ou macOS, use o interpretador do ambiente virtual
 
-### 4. Executar o sistema
 ```bash
-python main.py
+.venv/bin/python -m pip install mediapipe==0.10.21 opencv-contrib-python pygame
+.venv/bin/python main.py
 ```
 
 > ⚠️ Certifique-se de que o arquivo `alerta.mp3` esteja na mesma pasta do `main.py`.
@@ -47,7 +50,7 @@ python main.py
 
 Abaixo, uma captura do funcionamento do sistema:
 
-![demonstração](https://github.com/pedromourabarros/gs-IOT/raw/main/image.png)
+![demonstração](./image.png)
 
 ---
 
